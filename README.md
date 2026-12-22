@@ -1,4 +1,4 @@
-# 👋 Hi, I’m @daniihacker12
+# https://danishhussain.pro/
 
 - 👀 I’m interested in hacking and programming.
 - 🌱 I’m currently learning C++, Python, and front-end development.
